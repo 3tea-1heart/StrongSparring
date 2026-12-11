@@ -1,0 +1,46 @@
+# 构建产物与本地生成
+out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 训练/实验产物
+results/*.json
+results/*.csv
+training/checkpoints/
+training/*.pt
+training/*.onnx
+*.bin
+
+# 官方选手包（可自取，不入库）
+scripts/kit.zip
+scripts/kit_extracted/
+kit_extracted/
+scripts/*.json
+scripts/*.html
+scripts/*.js
+
+# 第三方下载的源码（MIT 许可，通过 scripts/fetch_opponents.py 自取；仅保留 manifest 登记表）
+opponents/community/
+opponents/official/
+
+# 回放与日志
+*.txt.gz
+*.replay
+logs/
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 密钥（绝对不入库）
+.env
+*.token
